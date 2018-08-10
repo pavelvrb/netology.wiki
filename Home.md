@@ -1,10 +1,3 @@
-Welcome to the netology1 wiki!
-
-
-
-`INSERT INTO films VALUES ('Побег из Шоушенка', 2, 'США', 28341469, '1994-2-1');`
-`INSERT INTO films VALUES ('Бойцовский клуб', 4, 'США, Германия', 37030102, '1999-9-11'), ('1+1', 5, 'Франция', 10198820, '2011-10-2');
-
 create table films (title VARCHAR, id SERIAL PRIMARY KEY, country VARCHAR, box_office SERIAL, release_year TIMESTAMP);
 INSERT INTO films VALUES ('12 разгневанных мужчин', 1, 'США', 340000, '1956-1-1'), ('Побег из Шоушенка', 2, 'США', 28341469, '1994-2-1'), ('Бесславные ублюдки', 3, 'Германия, США', 120540719, '1994-02-01'),('Бойцовский клуб', 4, 'США, Германия', 37030102, '1999-9-11'), ('1+1', 5, 'Франция', 10198820, '2011-10-2');
 select * from films;
@@ -17,13 +10,8 @@ select * from films;
  1+1                    |  5 | Франция       |   10198820 | 2011-10-02 00:00:00
 (5 rows)
 
-`
 
-
-
-
-
-`create table persons (id serial PRIMARY KEY, fio VARCHAR);
+create table persons (id serial PRIMARY KEY, fio VARCHAR);
 INSERT INTO persons VALUES (1, 'Сидни Люмет'),(2, 'Эдвард Нортон'), (3, 'Морган Фриман'), (4, 'Франсуа Клюзе'), (5, 'Квентин Тарантино');
 select * from persons;
  id |        fio        
@@ -34,11 +22,8 @@ select * from persons;
   4 | Франсуа Клюзе
   5 | Квентин Тарантино
 
-`
 
-
-
-`create table persons2content (person_id SERIAL, film_id SERIAL, person_type VARCHAR); 
+create table persons2content (person_id SERIAL, film_id SERIAL, person_type VARCHAR); 
 INSERT INTO persons2content VALUES (1, 1, 'Режиссер'), (2, 3, 'Актер'), (3, 5, 'Режиссер'), (4, 2, 'Актер'), (5, 4, 'Актер');
 select * from persons2content;
  person_id | film_id | person_type 
@@ -48,4 +33,3 @@ select * from persons2content;
          3 |       5 | Режиссер
          4 |       2 | Актер
          5 |       4 | Актер
-`
